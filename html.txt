@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Horor</title>
+    <style>
+        body {
+            background-color: black;
+            color: red;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 100px;
+            font-size: 50px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #dddddd;
+        }
+
+        .box {
+            border: 2px solid red;
+            width: 300px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        button {
+            background-color: red;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkred;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HOROR</h1>
+
+    <div class="box">
+        <p>Selamat datang di web horor.</p>
+        <p>Berani masuk sendirian?</p>
+        <button>Klik Jika Berani</button>
+    </div>
+
+</body>
+</html>
